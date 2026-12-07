@@ -2,4 +2,4 @@
 title: Games
 ---
 
-The shelf. Every horror title in the collection, newest first.
+Every game we've shipped, newest first.

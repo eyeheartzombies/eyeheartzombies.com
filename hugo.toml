@@ -5,7 +5,7 @@ timeZone = 'America/Chicago'
 disableKinds = ['taxonomy', 'term']
 
 [params]
-  description = 'PSX-era horror games, one corrupt save at a time.'
+  description = 'Eyeheart Zombies — an independent horror games studio.'
 
 [build]
   buildStats = false

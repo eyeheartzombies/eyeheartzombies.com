@@ -9,11 +9,14 @@
       {{ with .Params.platform }}
         <div><dt>Platform</dt><dd>{{ . }}</dd></div>
       {{ end }}
+      {{ with .Params.status }}
+        <div><dt>Status</dt><dd>{{ . }}</dd></div>
+      {{ end }}
     </dl>
   </header>
   <div class="prose">
     {{ .Content }}
   </div>
-  <p class="back"><a href="/games/">Back to the shelf</a></p>
+  <p class="back"><a href="/games/">Back to all games</a></p>
 </article>
 {{ end }}
