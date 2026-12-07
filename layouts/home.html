@@ -1,15 +1,22 @@
 {{ define "main" }}
 <section class="hero">
   <h1 class="wordmark">eyeheart<br>zombies</h1>
-  <p class="lede">A shelf of PSX-era horror games. Corrupt saves, fixed cameras, doors that take too long to open.</p>
-  <a class="btn" href="/games/">Browse the games</a>
+  <p class="lede">We make small, mean horror games — the kind you rented on a Friday night and thought about all weekend.</p>
+  <a class="btn" href="/games/">See our games</a>
 </section>
 <section class="latest" aria-labelledby="latest-heading">
-  <h2 id="latest-heading">On the shelf</h2>
+  <h2 id="latest-heading">Our games</h2>
   <ul class="game-rows">
     {{ range first 5 (sort (where site.RegularPages "Section" "games") "Params.released" "desc") }}
       <li>{{ partial "game-row.html" . }}</li>
     {{ end }}
   </ul>
+</section>
+<section class="about" aria-labelledby="about-heading">
+  <h2 id="about-heading">The studio</h2>
+  <div class="intro">
+    <p>Eyeheart Zombies is a small independent studio building horror games the way we remember them: fixed cameras, chunky polygons, and doors that take too long to open.</p>
+    <p>Everything here is made by a handful of people who never got over the PSX era.</p>
+  </div>
 </section>
 {{ end }}

@@ -165,6 +165,7 @@ main {
 }
 
 .latest,
+.about,
 .page-head {
   padding-top: var(--space-6);
 }
