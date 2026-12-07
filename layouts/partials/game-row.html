@@ -1,0 +1,8 @@
+<a class="game-row" href="{{ .RelPermalink }}">
+  <span class="game-row-title">{{ .Title }}</span>
+  <span class="game-row-meta">
+    {{ with .Params.released }}<span>{{ . }}</span>{{ end }}
+    {{ with .Params.platform }}<span>{{ . }}</span>{{ end }}
+  </span>
+  {{ with .Description }}<span class="game-row-desc">{{ . }}</span>{{ end }}
+</a>

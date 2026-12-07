@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+  <meta name="description" content="{{ .Description | default site.Params.description }}">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="site-brand" href="/">{{ site.Title }}</a>
+    <nav aria-label="Main">
+      {{ if eq .Section "games" }}
+      <a href="/games/" aria-current="page">Games</a>
+      {{ else }}
+      <a href="/games/">Games</a>
+      {{ end }}
+    </nav>
+  </header>
+  <main id="main">
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer class="site-footer">
+    <p>{{ site.Title }} &middot; {{ now.Year }}</p>
+  </footer>
+</body>
+</html>

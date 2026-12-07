@@ -1,0 +1,10 @@
+[build]
+  command = "hugo --gc --minify"
+  publish = "public"
+
+[build.environment]
+  HUGO_VERSION = "0.167.0"
+
+[dev]
+  command = "hugo serve -D"
+  targetPort = 1313

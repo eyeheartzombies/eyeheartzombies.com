@@ -1,0 +1,19 @@
+{{ define "main" }}
+<article class="game-detail">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    <dl class="meta">
+      {{ with .Params.released }}
+        <div><dt>Released</dt><dd>{{ . }}</dd></div>
+      {{ end }}
+      {{ with .Params.platform }}
+        <div><dt>Platform</dt><dd>{{ . }}</dd></div>
+      {{ end }}
+    </dl>
+  </header>
+  <div class="prose">
+    {{ .Content }}
+  </div>
+  <p class="back"><a href="/games/">Back to the shelf</a></p>
+</article>
+{{ end }}

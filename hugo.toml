@@ -1,0 +1,14 @@
+baseURL = 'https://eyeheartzombies.com/'
+locale = 'en-us'
+title = 'Eyeheart Zombies'
+timeZone = 'America/Chicago'
+disableKinds = ['taxonomy', 'term']
+
+[params]
+  description = 'PSX-era horror games, one corrupt save at a time.'
+
+[build]
+  buildStats = false
+
+[markup.goldmark.renderer]
+  unsafe = true
